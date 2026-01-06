@@ -1,0 +1,4 @@
+tqdm
+nltk
+pycocotools
+Pillow
